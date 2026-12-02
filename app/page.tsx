@@ -105,13 +105,13 @@ export default function Home() {
             <span>No link handy? Try a sample:</span>
             <button
               onClick={() => {
-                const sample = "https://github.com";
+                const sample = "https://github.com/Siyapin/repodoc-ai";
                 setRepoUrl(sample);
                 analyzeRepo(sample);
               }}
               className="text-indigo-400 hover:underline cursor-pointer"
             >
-              shadcn-ui/ui
+              https://github.com/Siyapin/repodoc-ai
             </button>
           </div>
         </div>
